@@ -1,0 +1,33 @@
+look | смотреть
+look forward | ожидать
+look forward to | предвкушать
+hello | привет
+good morning | доброе утро
+good afternoon | добрый день
+good evening | добрый вечер
+good night | спокойной ночи
+how are you | как дела
+thank you | спасибо
+you are welcome | пожалуйста
+see you later | до скорой встречи
+goodbye | до свидания
+have a nice day | хорошего дня
+screen | экран
+window | окно
+door | дверь
+house | дом
+cat | кошка
+book | книга
+water | вода
+food | еда
+apple | яблоко
+friend | друг
+work | работа
+school | школа
+university | университет
+time | время
+day | день
+night | ночь
+beautiful | красивый
+important | важный
+language | язык
