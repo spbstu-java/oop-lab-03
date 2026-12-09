@@ -1,0 +1,96 @@
+dog | собака
+cat | кошка
+bird | птица
+fish | рыба
+horse | лошадь
+cow | корова
+pig | свинья
+look | смотреть
+look at | смотреть на
+look for | искать
+look after | присматривать за
+look up | искать в справочнике
+look forward to | предвкушать
+run | бегать
+run away | убегать
+run into | случайно встретить
+run out of | исчерпать
+sleep | спать
+wake up | просыпаться
+go | идти
+go home | идти домой
+go out | выходить
+go on | продолжать
+get | получать
+get up | вставать
+get ready | приготовиться
+get on my nerves | действовать на нервы
+take | брать
+take a seat | сесть
+take care | быть осторожным
+make | делать
+make a decision | принять решение
+make a mistake | ошибиться
+friend | друг
+good friend | хороший друг
+best friend | лучший друг
+window | окно
+door | дверь
+house | дом
+big house | большой дом
+morning | утро
+good morning | доброе утро
+evening | вечер
+good evening | добрый вечер
+day | день
+good day | добрый день
+work | работа
+hard work | тяжёлая работа
+school | школа
+university | университет
+book | книга
+notebook | тетрадь
+read | читать
+read a book | читать книгу
+write | писать
+letter | письмо
+write a letter | написать письмо
+water | вода
+glass of water | стакан воды
+tea | чай
+coffee | кофе
+breakfast | завтрак
+have breakfast | завтракать
+dinner | ужин
+have dinner | ужинать
+time | время
+watch | часы
+phone | телефон
+mobile phone | мобильный телефон
+car | машина
+red car | красная машина
+city | город
+big city | большой город
+street | улица
+weather | погода
+good weather | хорошая погода
+rain | дождь
+snow | снег
+today | сегодня
+tomorrow | завтра
+because | потому что
+but | но
+and | и
+very | очень
+very good | очень хорошо
+very big | очень большой
+I | я
+we | мы
+my | мой
+this | этот
+that | тот
+he | он
+she | она
+it | оно
+they | они
+you | ты
